@@ -1,0 +1,16 @@
+{
+  "name": "scion-orchard",
+  "version": "0.1.0",
+  "description": "A framework of commands: one store for a project's files, their full history, and a knowledge graph of how everything in them is connected.",
+  "repository": "https://github.com/AgenticCore/scion-orchard-js",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "bin": { "orchard": "bin/orchard.mjs" },
+  "exports": { ".": "./src/index.mjs" },
+  "scripts": {
+    "start": "node bin/orchard.mjs",
+    "test": "node --test"
+  }
+}

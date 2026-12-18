@@ -1,0 +1,5 @@
+#!/bin/sh
+# Starts scion-orchard on Linux and macOS, with code made out of text switched off in Node.
+# The program checks this itself at its start and refuses to run without it.
+here=$(dirname "$0")
+exec node --disallow-code-generation-from-strings "$here/orchard.mjs" "$@"

@@ -1,0 +1,9 @@
+# Results of test and measurement runs. They are written again by every run.
+out/
+
+# Nothing is installed: this project uses Node's built-in modules only.
+node_modules/
+
+# A working folder's own state, and key folders. Never commit a key.
+.orchard/
+*.key

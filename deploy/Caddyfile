@@ -1,0 +1,6 @@
+# Drop-in reverse proxy for Scion-orchard (Node.js 24 edition)
+orchard.example.com {
+    reverse_proxy 127.0.0.1:4770 {
+        header_up X-Forwarded-Proto {scheme}
+    }
+}

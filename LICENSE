@@ -1,0 +1,119 @@
+Scion-orchard Community Licence
+Version 1.0
+
+Copyright (c) 2026 The Scion-orchard Authors. All rights reserved.
+
+
+1. Words used in this licence
+
+"The Software" is Scion-orchard: the program and its documents in this repository, in
+source form or in any other form.
+
+"The Licensor" is the owner of the copyright in the Software, named in the copyright
+line above.
+
+"You" is the person who uses the Software. Where that person uses it for an employer or
+for another organisation, "You" is also that organisation, together with every
+organisation that controls it, is controlled by it, or is under common control with it.
+
+"A Changed Version" is any work that is based on the Software.
+
+"Yearly Revenue" is the total income of an organisation, and of every organisation
+counted with it under "You", in its last complete business year, from all sources,
+before costs, in US dollars or the same value in another currency.
+
+
+2. What You may do, free of charge
+
+If You are under the limit of section 3, the Licensor gives You a worldwide,
+non-exclusive, royalty-free licence to use the Software, to copy it, to make Changed
+Versions, and to pass the Software and Changed Versions on to others, under the
+conditions of section 4.
+
+
+3. The limit
+
+(a) An individual who uses the Software for their own projects is under the limit.
+
+(b) An organisation is under the limit while its Yearly Revenue is not more than
+    1,000,000 US dollars.
+
+(c) An organisation whose Yearly Revenue is more than 1,000,000 US dollars is over the
+    limit. It has no rights under this licence. Before it uses the Software it needs a
+    separate commercial licence from the Licensor. To ask for one, write to the Licensor
+    through the page of the repository where the Software is published. The Licensor
+    may grant or refuse a commercial licence.
+
+(d) An organisation that was under the limit and goes over it may go on using the
+    Software for 90 days from the end of the business year in which it went over. Within
+    those 90 days it must get a commercial licence or stop using the Software.
+
+(e) A person who receives the Software as a fixed part of a finished product from
+    someone who holds a commercial licence does not need a licence of their own to use
+    that product.
+
+
+4. Conditions when You pass the Software on
+
+(a) Give every receiver a copy of this licence, unchanged.
+
+(b) Keep every copyright notice, and the file NOTICE if there is one, in all copies.
+
+(c) Say plainly, in each file You changed, that You changed it.
+
+(d) You may put other terms on Your own changes, but not on the Software itself, and
+    You may not take away or loosen the limit of section 3 for anyone.
+
+(e) You may not offer the Software to others as a paid or hosted service whose main
+    value is the Software itself, unless You hold a commercial licence.
+
+(f) Each receiver gets their rights from the Licensor under this licence directly, and
+    under the same limit.
+
+
+5. Patents
+
+The Licensor, and every person who contributes to the Software, gives You, while You
+are under the limit, a licence to those of their patents that the Software as they
+provided it would otherwise infringe. That licence ends for You on the day You start a
+patent claim that says the Software infringes a patent.
+
+
+6. Names
+
+This licence gives no right to the names "Scion-orchard" and "Orchard", or to any mark
+or logo of the Licensor, except to say truthfully where a work comes from. A Changed
+Version that You pass on must not be presented as the original Software.
+
+
+7. What others contribute
+
+Unless a contributor says otherwise in writing, whatever is sent to the Licensor to be
+included in the Software is given under this licence, and the contributor also lets the
+Licensor offer it under commercial licences.
+
+
+8. No warranty
+
+The Software is provided "as is", without any warranty or condition of any kind, said
+or implied. This includes any warranty of title, of fitness for a purpose, and of
+non-infringement. You alone decide whether it is right to use the Software, and You
+carry every risk of using it.
+
+
+9. Limit of liability
+
+To the extent the law allows, neither the Licensor nor any contributor is liable to You
+for any damage of any kind that arises from this licence or from the use of the
+Software, or from not being able to use it. This includes direct, indirect, special and
+following damage, loss of data, loss of work and loss of profit, and it holds whatever
+the legal ground, even if the possibility of such damage was known.
+
+
+10. End of the licence
+
+This licence ends for You at once when You break it. You must then stop using the
+Software and delete Your copies. Sections 6, 8 and 9 stay in force.
+
+
+End of the licence

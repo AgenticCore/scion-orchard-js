@@ -1,0 +1,18 @@
+[Unit]
+Description=Scion-orchard Server (Node.js 24)
+After=network-online.target
+
+[Service]
+Type=simple
+User=orchard
+Group=orchard
+ExecStart=/usr/bin/node --disallow-code-generation-from-strings /opt/scion-orchard/bin/orchard.mjs server start --host 127.0.0.1 --port 4770
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+ReadWritePaths=/var/lib/orchard
+
+[Install]
+WantedBy=multi-user.target

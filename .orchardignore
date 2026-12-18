@@ -1,0 +1,5 @@
+# What a read of this project's own folder leaves out.
+# (The folders ".git" and ".orchard" are never read: they belong to the tools.)
+
+# Results of the last test and measurement runs. They are written again by every run.
+out/
